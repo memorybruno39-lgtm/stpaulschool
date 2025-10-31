@@ -1,0 +1,11 @@
+:root{
+  --green:#2e7d32;
+  --brown:#6d4c41;
+  --container:1100px;
+}
+body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;}
+.logo-placeholder{width:56px;height:56px;background:linear-gradient(135deg,var(--brown),var(--green));display:inline-block}
+.page-title-banner{background:var(--brown);}
+.card-cta{background:linear-gradient(135deg, rgba(46,125,50,0.08), rgba(109,76,65,0.04));border:1px solid rgba(0,0,0,0.04);}
+.img-thumb{width:100%;height:200px;object-fit:cover;border-radius:6px;}
+.admin-note{background:#fff3cd;padding:10px;border-left:4px solid #ffe08a;border-radius:4px}
